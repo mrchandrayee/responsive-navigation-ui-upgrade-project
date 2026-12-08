@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f5fb"><title>Responsive Navigation UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>RESPONSIVE NAVIGATION<br>UI UPGRADE</h1><p>HTML | CSS | JS</p></header>
+
+<section class="demo-section">
+<h2>BASIC NAVIGATION UI</h2>
+<header class="navbar basic-navbar">
+  <a class="logo" href="#home" aria-label="AV Studio home"><span>AV</span> Studio</a>
+  <nav class="desktop-menu" aria-label="Basic navigation">
+    <a class="nav-link active" href="#home">Home</a><a class="nav-link" href="#about">About Us</a><a class="nav-link" href="#services">Services</a><a class="nav-link" href="#blog">Blog</a><a class="nav-link" href="#contact">Contact Us</a>
+  </nav>
+  <button class="menu-toggle basic-toggle" type="button" aria-label="Open basic navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<div class="mobile-preview basic-preview" id="basicPreview">
+  <div class="preview-top"><a class="logo" href="#home"><span>AV</span> Studio</a><button class="preview-close" type="button" aria-label="Close basic navigation">×</button></div>
+  <nav class="preview-links" aria-label="Basic mobile navigation">
+    <a class="nav-link active" href="#home">Home</a><a class="nav-link" href="#about">About Us</a><a class="nav-link" href="#services">Services</a><a class="nav-link" href="#blog">Blog</a><a class="nav-link" href="#contact">Contact Us</a>
+  </nav>
+</div>
+</section>
+
+<section class="demo-section premium-section">
+<h2>PREMIUM NAVIGATION UI</h2>
+<header class="navbar premium-navbar">
+  <a class="logo" href="#home" aria-label="AV Studio home"><span>AV</span> Studio</a>
+  <nav class="desktop-menu" aria-label="Premium navigation">
+    <a class="nav-link active" href="#home">Home</a><a class="nav-link" href="#about">About Us</a><a class="nav-link" href="#services">Services</a><a class="nav-link" href="#blog">Blog</a><a class="nav-link" href="#contact">Contact Us</a>
+  </nav>
+  <div class="desktop-actions" aria-label="Social links">
+    <a href="#facebook" aria-label="Facebook">f</a><a href="#instagram" aria-label="Instagram">◎</a><a href="#youtube" aria-label="YouTube">▶</a>
+  </div>
+  <a class="get-started" href="#contact">Get Started <span>→</span></a>
+  <button class="menu-toggle premium-toggle" type="button" aria-label="Open premium navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<div class="premium-overlay" id="premiumOverlay"></div>
+<aside class="premium-drawer" id="premiumDrawer" aria-label="Premium mobile navigation" aria-hidden="true">
+  <div class="drawer-head"><a class="logo" href="#home"><span>AV</span> Studio</a><button class="drawer-close" type="button" aria-label="Close premium navigation">×</button></div>
+  <nav class="drawer-links">
+    <a class="nav-link active" href="#home">Home</a><a class="nav-link" href="#about">About Us</a><a class="nav-link" href="#services">Services</a><a class="nav-link" href="#blog">Blog</a><a class="nav-link" href="#contact">Contact Us</a>
+  </nav>
+  <div class="drawer-social">
+    <a href="#facebook" aria-label="Facebook">f</a><a href="#instagram" aria-label="Instagram">◎</a><a href="#youtube" aria-label="YouTube">▶</a>
+  </div>
+  <a class="get-started drawer-cta" href="#contact">Get Started <span>→</span></a>
+</aside>
+
+<div class="follow">FOLLOW FOR MORE UI INSPIRATION</div>
+<footer>RESPONSIVE NAVIGATION · BASIC VS PREMIUM</footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/app.js"></script>
+</body></html>
